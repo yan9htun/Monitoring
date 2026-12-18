@@ -1,0 +1,3 @@
+# Real secrets must never be committed. Keep only *.example.yaml templates.
+*secret*.yaml
+!*.example.yaml
